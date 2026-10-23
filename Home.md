@@ -1,4 +1,4 @@
-# 🎓 CampusConnect — Peer Tutoring & Academic Collaboration Platform
+#  CampusConnect- Peer Tutoring & Academic Collaboration Platform
 
 [![GitHub Repository](https://img.shields.io/badge/GitHub-campusconnect-blue?logo=github)](https://github.com/samuelbukumni/campusconnect)
 
