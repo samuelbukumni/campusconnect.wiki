@@ -1,4 +1,4 @@
-## Phase 7: Cloud Deployment on Render.com,
+## Phase 7: Cloud Deployment on Render.com
 
 Deploying the backend live on Render makes it available for testing and defense presentation:
 
